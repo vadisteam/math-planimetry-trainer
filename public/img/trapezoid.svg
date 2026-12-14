@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260">
+  <polygon points="125,55 295,55 365,195 55,195"
+           fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+  <line x1="125" y1="55" x2="125" y2="195"
+        stroke="#dc2626" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M125 180 H140 V195" fill="none"
+        stroke="#dc2626" stroke-width="2"/>
+  <text x="210" y="42" font-size="20" text-anchor="middle"
+        fill="#1e40af">a</text>
+  <text x="210" y="225" font-size="20" text-anchor="middle"
+        fill="#1e40af">b</text>
+  <text x="105" y="130" font-size="19" text-anchor="end"
+        fill="#b91c1c">h</text>
+  <text x="210" y="252" font-size="15" text-anchor="middle"
+        fill="#475569">Трапеция</text>
+</svg>

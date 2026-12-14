@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250">
+  <rect x="45" y="45" width="130" height="130"
+        rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+  <rect x="245" y="65" width="160" height="80"
+        rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/>
+  <text x="110" y="195" font-size="19" text-anchor="middle"
+        fill="#1e40af">Квадрат</text>
+  <text x="325" y="170" font-size="19" text-anchor="middle"
+        fill="#166534">Прямоугольник</text>
+  <text x="110" y="222" font-size="18" text-anchor="middle"
+        fill="#1e40af">36 см²</text>
+  <text x="325" y="200" font-size="18" text-anchor="middle"
+        fill="#166534">32 см²</text>
+</svg>

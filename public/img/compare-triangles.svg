@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260">
+  <polygon points="45,175 145,45 205,175"
+           fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+  <polygon points="250,175 330,35 415,175"
+           fill="#fce7f3" stroke="#db2777" stroke-width="4"/>
+  <text x="125" y="205" font-size="18" text-anchor="middle"
+        fill="#1e40af">Первый</text>
+  <text x="330" y="205" font-size="18" text-anchor="middle"
+        fill="#9d174d">Второй</text>
+  <text x="125" y="232" font-size="18" text-anchor="middle"
+        fill="#1e40af">24 см²</text>
+  <text x="330" y="232" font-size="18" text-anchor="middle"
+        fill="#9d174d">30 см²</text>
+</svg>
